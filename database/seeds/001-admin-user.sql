@@ -1,0 +1,6 @@
+-- StudyHall seed: Admin user
+-- Password hash is injected by the TypeScript seed runner (db-seed.ts)
+-- This file documents the intended admin user — actual INSERT is handled in code
+-- because bcrypt hashing cannot be done in raw SQL.
+--
+-- admin@studyhall.app / Admin123!  (development only — change in production)
