@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "StudyHall",
+    "slug": "studyhall",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "studyhall",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#3366FF"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.studyhall.app"
+    },
+    "android": {
+      "package": "com.studyhall.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#3366FF"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow StudyHall to access your camera to scan QR codes."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
